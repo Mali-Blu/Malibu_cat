@@ -1,0 +1,290 @@
+:root {
+    --primary: #2c3e50;
+    --accent: #3498db;
+    --accent-dark: #2980b9;
+    --accent-light: #eaf4fd;
+    --bg: #f4f7f6;
+    --card: #ffffff;
+    --text: #222;
+    --muted: #667;
+    --border: #e3e6e8;
+    --shadow: 0 2px 8px rgba(0,0,0,0.07);
+    --header-h: 56px;
+    --tabs-h: 48px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* ---------- Закреплённый верх (шапка + табы) ---------- */
+.top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--card);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    padding-top: max(0.6rem, env(safe-area-inset-top));
+    min-height: var(--header-h);
+    background: var(--primary);
+    color: #fff;
+}
+
+.app-header h1 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    flex: 1;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.4rem;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+.icon-btn:active { background: rgba(255,255,255,0.15); }
+.icon-btn.hidden { visibility: hidden; pointer-events: none; }
+
+/* ---------- Табы ---------- */
+.tabs {
+    display: flex;
+    min-height: var(--tabs-h);
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+}
+.tab {
+    flex: 1;
+    padding: 0.75rem 0.4rem;
+    background: transparent;
+    border: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--muted);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: 0.15s;
+    font-family: inherit;
+}
+.tab.active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+}
+.tab:active { background: var(--accent-light); }
+
+/* ---------- Поиск (только на табе «Каталог») ---------- */
+.search-bar {
+    position: sticky;
+    top: calc(var(--header-h) + var(--tabs-h));
+    z-index: 900;
+    padding: 0.6rem 0.8rem;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+}
+.search-bar[hidden] { display: none; }
+.search-bar input {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    font-size: 1rem;
+    background: #f7f8f9;
+    outline: none;
+    transition: 0.15s;
+}
+.search-bar input:focus {
+    border-color: var(--accent);
+    background: #fff;
+    box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+/* ---------- Списки ---------- */
+.list-menu {
+    list-style: none;
+    padding: 0.6rem 0.7rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.list-menu li {
+    background: var(--card);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: transform 0.1s;
+}
+.list-menu li:active { transform: scale(0.99); }
+
+.list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.9rem 1rem;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.list-item:active { background: var(--accent-light); }
+.list-item.static { cursor: default; }
+.list-item.static:active { background: transparent; }
+
+.list-item-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    flex: 1;
+    min-width: 0;
+}
+.list-item-name {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--primary);
+    word-break: break-word;
+}
+.list-item-sub {
+    font-size: 0.82rem;
+    color: var(--muted);
+    word-break: break-word;
+}
+.list-item-sub.note {
+    color: var(--accent-dark);
+    font-weight: 600;
+}
+
+.chevron {
+    font-size: 1.6rem;
+    color: var(--muted);
+    flex-shrink: 0;
+    line-height: 1;
+    font-weight: 300;
+}
+.chevron.ext {
+    font-size: 1.1rem;
+    color: var(--accent);
+}
+
+/* ---------- Инфо о поиске ---------- */
+.result-info {
+    padding: 0.7rem 1rem 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+/* ---------- Детали товара ---------- */
+.item-detail {
+    padding: 1rem 0.8rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.detail-title {
+    font-size: 1.35rem;
+    color: var(--primary);
+    font-weight: 700;
+    word-break: break-word;
+    line-height: 1.3;
+}
+.detail-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+.badge {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.7rem;
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    border-radius: 20px;
+    font-weight: 600;
+}
+.detail-section {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: var(--shadow);
+}
+.section-title {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+    font-weight: 700;
+}
+.desc-content {
+    font-size: 0.95rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: #333;
+}
+.desc-content a {
+    color: var(--accent);
+    text-decoration: underline;
+    word-break: break-all;
+}
+.art-section {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+    color: #fff;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    box-shadow: 0 4px 14px rgba(52,152,219,0.35);
+}
+.art-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.85;
+    margin-bottom: 0.4rem;
+    font-weight: 700;
+}
+.art-value {
+    font-size: 1.05rem;
+    font-weight: 700;
+    word-break: break-word;
+    line-height: 1.4;
+}
+.art-value a {
+    color: #fff;
+    text-decoration: underline;
+    word-break: break-all;
+}
+
+.empty {
+    padding: 3rem 1rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+@media (min-width: 640px) {
+    .list-menu, .item-detail, .result-info {
+        max-width: 720px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

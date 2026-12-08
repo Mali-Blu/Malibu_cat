@@ -1,0 +1,661 @@
+{
+  "items": [
+    {
+      "name": "Масло ДВС 5w-30",
+      "class": "1.5 / 2.0",
+      "category": "Жидкости",
+      "desc": "❗️❗️️ ТОЛЬКО ЕСЛИ НА КРЫШКЕ НАДПИСЬ 5w-30❗️❗️\r\nACDelco - 10-9329\r\nACDelco - 10-9324\r\nMobil 1 - 124317\r\nMobil 1 - 124315\r\nMobil - 125195\r\nPENNZOIL PLATINUM - 550022689\r\nQUAKER STATE Ultimate Durability - 550046194\r\nQUAKER STATE Ultimate Durability - 550046169\r\nMAG1 Full Synthetic FMX - MAG64193\r\nMAG1 Full Synthetic FMX - MAG62891\r\nXENUM PRO DX1 - 1891001A\r\nXENUM PRO DX1 - 2263005A\r\nValvoline SYNPOWER DX1 SAE 5W-30\r\nWolf ECOTECH 0W-20\r\nZIC X5 5W-30\r\nMOTUL 8100 ECO-LITE 5W-30\r\nZIC X7 5W-30\r\nRAVENOL dxg 5W-30\r\nKIXX G1 DEXOS1 SN PLUS 5W-30\r\nЛукойл (Lukoil) GENESIS ARMORTECH DX1 5W-30\r\nLiqui Moly SPECIAL TEC DX1 5W-30 НС\r\nQuaker state 5w30 dexos 1gen2/3\r\nACDelco 5W-30 Dexos1 GEN3 Full Synthetic\r\nMobil Full Synthetic 5W30 Dexos1 Gen2\r\nPENNZOIL PLATINUM Full Synthetic 5W-30 Motor Oil\r\nQUAKER STATE Ultimate Durability Full Synthetic 5W-30\r\nMAG1 Full Synthetic FMX 5W-30 DEXOS1 Gen3",
+      "art": "Допуск dexos 1 gen 2/3"
+    },
+    {
+      "name": "Масло ДВС (0w-20)",
+      "class": "1.5",
+      "category": "Жидкости",
+      "desc": "ACDelco \r\n* 0W-20 Dexos1 GEN3 Full Synthetic : 10-9326, 10-9322\r\n\r\nMobil 1\r\n* Full Synthetic 0W-20 : 124185\r\n* Full Synthetic 0W-20 : 124184\r\n* Full Synthetic 0W20 Dexos1 Gen2 : 125197\r\n\r\nPENNZOIL PLATINUM \r\n* Full Synthetic 0W-20 Motor Oil : 550036541\r\n* Full Synthetic 0W-20 Motor Oil : 550046127\r\n\r\nQUAKER STATE\r\n* Ultimate Durability Full Synthetic 0W-20 : 550046181\r\n* Ultimate Durability Full Synthetic 0W-20 : 550046176\r\n\r\nMAG1\r\n* Full Synthetic FMX 0W-20 DEXOS1 Gen3 : MAG65834\r\n\r\nValvoline\r\n* SYNPOWER DX1 SAE 0W-20\r\n\r\nYacco\r\n* LUBE HY 0w20 DX1G2\r\n\r\nMOTUL\r\n* 8100 ECO-LITE 0W-20\r\n\r\nMANNOL\r\n* Legend 0W-20\r\n\r\nQuaker state\r\n* 0W-20\r\n\r\nWolf\r\n* ECOTECH 0W-20\r\n\r\nChampion\r\n* 0w-20",
+      "art": "Допуск dexos 1 gen 2/3"
+    },
+    {
+      "name": "Масло АКПП",
+      "class": "1,5/2.0",
+      "category": "Жидкости",
+      "desc": "Kixx ATF DX-VI\r\n\r\nZIC ATF DEXRON 6\r\n\r\nRAVENOL ATF Dexron VI\r\n\r\nMobil ATF Multi-Vehicle\r\n\r\nValvoline Light & Heavy Duty ATF / CVT\r\n\r\nMAG1 Full Synthetic ATF DEXRON VI & MERCON LV (946 мл) - MAG64092\r\n\r\nGNV Trans Control ATF Dexron VI (1л.) - GTCAVI1111062507410001\r\n\r\nGNV Trans Control ATF Dexron VI (4л.) - GTCAVI1111062507410004\r\n\r\nXENUM XA-TRAN DX VI (1л.) - 1556001AS\r\n\r\nCинтетическое трансмиссионное масло ACDelco Dexron VI ATF (946 мл) - 10-9243; 10-9306\r\n\r\nМасло для АКПП Mobil ATF Dexron VI (946 мл) - 126411",
+      "art": "dexron6"
+    },
+    {
+      "name": "Масло CVT ",
+      "class": "1.5",
+      "category": "Жидкости",
+      "desc": "Valvoline Light & Heavy Duty ATF / CVT\r\nYacco ATF CVT\r\nKixx CVTF (вариатор)\r\nZIC CVT Multi\r\nXenum XA-TRAN CVT (1л.) 1525001AS\r\nMAG1 CVT  MAG63318\r\nGNV Multi Power CVT R (1л.) GMCR13131032309111001\r\nGNV Multi Power CVT R (4л.) GMCR13131032309111004",
+      "art": "DEX CVT"
+    },
+    {
+      "name": "Антифриз",
+      "category": "Жидкости",
+      "desc": "Админ залил себе CoolStream Premium 40, изменений в работе не заметил, но лучше оригинал.",
+      "art": "Антифриз GM Dex-Cool 93170402"
+    },
+    {
+      "name": "Фильтр вариатора ",
+      "class": "1.5T CVT",
+      "category": "Фильтры",
+      "art": "24290959"
+    },
+    {
+      "name": "Фильтр вариатора ",
+      "class": "Hybrid",
+      "category": "Фильтры",
+      "art": "24254192"
+    },
+    {
+      "name": "Маслянный фильтр",
+      "class": "1.5/2.0",
+      "category": "Фильтры",
+      "desc": "❗️Если вы используете масло 5w30, то предпочтительнее фильтр UPF64R❗️\r\n\r\nФильтр PF64 держит давление 22PSI. Аналоги сделаны на основе фильтра pf48, который держит 15PSI. Из за этого мусор циркулирует по системе и забивает клапан вентиляции картерных газов и маслянный насос и они выходят из строя\r\n\r\nНапример фильтр сакура, который вам посоветуют в автомагазине,  пробивается как аналог для pf64 и как аналог для pf48.\r\n\r\n❗️Если фильтр подошел по резьбе, это не значит, что его нужно использовать. ❗️\r\n\r\n\r\nПодробнее про сравнение фильтров: \r\nhttps://www.drive2.ru/b/627896457080356590/",
+      "art": "PF64 и upf64r(премиум версия PF64)"
+    },
+    {
+      "name": "Воздушный фильтр",
+      "class": "1.5",
+      "category": "Фильтры",
+      "desc": "BLUE PRINT ADW192219\r\nPATRON PF1835\r\nGoodwill AG821\r\nFiltron AP 152/6\r\nMahle / Knecht LX 4572\r\nMahle / Knecht LX 4711\r\nKolbenschmidt 50 014 880\r\nAlco Filters MD3054\r\nBSG BSG 65-135-037",
+      "art": "23430312"
+    },
+    {
+      "name": "Фильтр салонный",
+      "category": "Фильтры",
+      "desc": "ACDelco CF185\r\nAMD AMDFC872\r\nBIG Filter GB9976\r\nCorteco 4936 5684\r\nMahle / Knecht LA 1123",
+      "art": "13508023"
+    },
+    {
+      "name": "Плавающий сайлентблок заднего рычага",
+      "category": "Подвеска",
+      "desc": "BMW X3 (F25) 1.8 XDrive\r\nLEMFORDER 3645901\r\nABSEL BW352020\r\nGeneral Motors (Китай)  22949386\r\nО замене : https://www.drive2.ru/l/643943829287737371/\r\n",
+      "art": "Оригинал GM только в сборе с рычагом"
+    },
+    {
+      "name": "Рычаг передний",
+      "category": "Подвеска",
+      "desc": "Patron PS50305L\r\nPatron PS50305R\r\n",
+      "art": "84107271"
+    },
+    {
+      "name": "Опора переднего амортизатора ",
+      "category": "Подвеска",
+      "desc": "23335486",
+      "art": "84449978"
+    },
+    {
+      "name": "Опора заднего амортизатора",
+      "category": "Подвеска",
+      "desc": "23393573",
+      "art": "23393573"
+    },
+    {
+      "name": "Сайлентблок переднего рычага",
+      "category": "Подвеска",
+      "desc": "SIDEM\t809655\r\nAs Metal \t38OP1600\r\nAs Metal \t38OP1600\r\n",
+      "art": "84110416"
+    },
+    {
+      "name": "Амортизатор передний",
+      "category": "Подвеска",
+      "art": "84362037"
+    },
+    {
+      "name": "ШРУС наружный",
+      "class": "АКПП",
+      "category": "Подвеска",
+      "desc": "https://www.wildberries.ru/catalog/171930888/detail.aspx",
+      "art": "84227477, 84227538."
+    },
+    {
+      "name": "Стойки стабилизатора",
+      "category": "Подвеска",
+      "desc": "⚠️CLKH38L⚠️\r\n⚠️CLKH38R⚠️\r\nСтойки подходят, но отличаются углом установки, что влияет на их срок службы",
+      "art": "84871564"
+    },
+    {
+      "name": "Проставки ",
+      "category": "Подвеска",
+      "desc": "Не ставьте их, только подвеску убьете, но они есть на ВБ и озоне"
+    },
+    {
+      "name": "Рычаг верхний задний (банан)",
+      "category": "Подвеска",
+      "desc": "Patron PS50485L\r\nPatron PS50485R",
+      "art": "84149391"
+    },
+    {
+      "name": "Наконечник рулевой тяги ",
+      "category": "Подвеска",
+      "desc": "CTR CE0155R CE0155L\r\nPatron PS10070L\r\nPatron PS10070R\r\n4U OPA03410",
+      "art": "23449523"
+    },
+    {
+      "name": "Рычаг продольный задней подвески",
+      "category": "Подвеска",
+      "desc": "Patron PS2663\r\nCTR CR0108\r\nCTR CRG-19\r\nDorman TI92090PR\r\nPolcar O563",
+      "art": "23449526"
+    },
+    {
+      "name": "Колодки задние",
+      "class": "Без электро ручника",
+      "category": "Тормозная система",
+      "desc": "Sangsin Brake SP4118\r\nNakayama HP8929NY\r\nRaybestos MGD1915CH\r\nNIBK PN0961\r\nACDelco 171-1168;\r\nGM23411909; \r\nFMSID1921-9146; \r\nGM23498304",
+      "art": "23498304"
+    },
+    {
+      "name": "Колодки передние",
+      "category": "Тормозная система",
+      "desc": "Nakayama HP8928NY\r\nPatron PBP334 (Говно) \r\nRaybestos MGD1913CH\r\nCTR CKSS15\r\nSangsin Brake SP2917\r\nCTR GK1397",
+      "art": "23326280"
+    },
+    {
+      "name": "тормозной диск передний",
+      "category": "Тормозная система",
+      "desc": "Dia=300mm; H=46mm; Th=26mm; CentreDia=71mm; Holes=5\r\nBREMBO 09.B356.10 (11; 1X) \r\nSangsin SD3047\r\nFEBI 39190\r\nNIBK RN34003V\r\nAMD AMDBD458\r\nBlitz BB0422\r\nИ еще  хуева туча других",
+      "art": "23118061"
+    },
+    {
+      "name": "Жидкость тормозная",
+      "category": "Жидкости",
+      "desc": "BREMBO UNIVERSAL DOT4\r\nVALVOLINE 601457 VPS DOT 3 Brake Fluid \r\nACDELCO 104086\r\nBOSCH ESI6 Direct Replacement for DOT 3, DOT 4, and DOT 5.1; Quart \r\nИ любые другие",
+      "art": "DOT 3 и DOT 4"
+    },
+    {
+      "name": "Диск колесный",
+      "category": "Резина/диски",
+      "desc": "DIA70.3 5x115 (Можно взять 114.3 и у токаря превратить их в 115)\r\n\r\n    6.5x16 ET40\r\n    7.5x17 ET45\r\n    7x16 ET40\r\n    8.5x18 ET49\r\n    8.5x19 ET49\r\n\t\r\n\t"
+    },
+    {
+      "name": "Резина",
+      "category": "Резина/диски",
+      "desc": "    205/65R16\r\n    225/55R17\r\n    245/40R19\r\n    245/45R18\r\n\t\r\n\tЕсли устанавливаете нештатный размер, то воспользуйтесь калькулятором - https://mosautoshina.ru/calc/\r\n\t\r\n\tДавление в шинах, бар - 2.4\r\n\t\r\n\t"
+    },
+    {
+      "name": "Крепеж",
+      "category": "Резина/диски",
+      "desc": "Гайки M12x1.5\r\nШпилька Колесная AMD AMDHDKR11"
+    },
+    {
+      "name": "Датчики давления",
+      "category": "Резина/диски",
+      "desc": "433 МГц\r\nhttps://aliexpress.ru/item/32957361547.html?sku_id=66509652830\r\nПрибор для привязки датчиков - EL-50448 (озон,вб, али)"
+    },
+    {
+      "name": "Свечи",
+      "class": "1,5",
+      "category": "Двигатель 1.5",
+      "desc": "NGK 91970\r\nGeneral Motors 55490097\r\nFINWHALE Iridium FSI133\r\nBOSCH 8508 EVO\r\nCHAMPION 9665 Iridium\r\n",
+      "art": "ACDELCO 41156"
+    },
+    {
+      "name": "Катушка зажигания",
+      "class": "1,5",
+      "category": "Двигатель 1.5",
+      "desc": "NGK 49099\r\nPatron PCI1425\r\nDELPHI арт. GN1079712B1\r\nTesla CL243\r\nMeat & Doria 10776",
+      "art": "ACDELCO 25203537"
+    },
+    {
+      "name": "Ремкомплект цепи ГРМ",
+      "class": "1,5",
+      "category": "Двигатель 1.5",
+      "desc": "FEBI\t106729"
+    },
+    {
+      "name": "Сальники коленвала",
+      "class": "1,5",
+      "category": "Двигатель 1.5",
+      "desc": "ELRING\t587430\r\nElring 127.610\r\n"
+    },
+    {
+      "name": "Прокладка ГБЦ",
+      "class": "1,5",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "Reinz\t 61-10180-00",
+      "art": "12681524"
+    },
+    {
+      "name": "Прокладка под турбину",
+      "class": "1,5",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "ELRING\t766900"
+    },
+    {
+      "name": "Прокладка выхлопной трубы",
+      "class": "1,5",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "ELRING\t876820"
+    },
+    {
+      "name": "Болты ГБЦ",
+      "class": "1,5",
+      "category": "Двигатель 1.5",
+      "desc": "Reinz\t14-10015-01"
+    },
+    {
+      "name": "Уплотнительное кольцо вакуумного насоса",
+      "class": "1,5",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "ELRING\t587890",
+      "art": "12668429"
+    },
+    {
+      "name": "Ремкомплект форсунок",
+      "class": "1,5",
+      "category": "Двигатель 1.5",
+      "desc": "/start"
+    },
+    {
+      "name": "Датчик давления масла двигателя",
+      "class": "1,5",
+      "category": "Двигатель 1.5",
+      "desc": "Patron PE70109"
+    },
+    {
+      "name": "Электромагнитный клапан VVT",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "desc": "Krauf GVG1149BN\r\nKrauf GVG1149WZ\r\nNTY EFRPL003\r\n\r\nБез фирмы на алике: https://sl.aliexpress.ru/p?key=37g0OgD",
+      "art": "12671373"
+    },
+    {
+      "name": "Патрубок радиатора ниж",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "art": "23416973"
+    },
+    {
+      "name": "Прокладки теплообменника",
+      "class": "1.5",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "Elring 592.890 - водяной насос\r\nElring 592.860 - масляный радиатор\r\n"
+    },
+    {
+      "name": "Распредвал",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "art": "12675774  \r\n12675773"
+    },
+    {
+      "name": "Сальник распредвала",
+      "class": "1.5",
+      "category": "Прокладки/Сальники 1.5",
+      "art": "12636316 "
+    },
+    {
+      "name": "Шатун",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "desc": "Крепление GM GENUINE 11611067",
+      "art": "12674545"
+    },
+    {
+      "name": "Тарельчатый клапан",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "art": "12637241"
+    },
+    {
+      "name": "Шкив демпферный",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "art": " 12638583"
+    },
+    {
+      "name": "Впускной клапан",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "art": "12636317"
+    },
+    {
+      "name": "Крепления двигателя",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "desc": "GM GENUINE 84034329\r\nGM GENUINE 22937294"
+    },
+    {
+      "name": "Вакуумный насос",
+      "class": "1.5",
+      "category": "Двигатель 1.5",
+      "art": " 25204337"
+    },
+    {
+      "name": "Ключ",
+      "class": "Америка",
+      "category": "Аксессуары",
+      "desc": "Частота 433 Гц\r\nhttps://aliexpress.ru/item/1005001854758858.html\r\nhttps://aliexpress.ru/item/1005004298582571.html"
+    },
+    {
+      "name": "Наклейки на стойки",
+      "category": "Аксессуары",
+      "desc": "https://aliexpress.ru/item/1005005100167016.html"
+    },
+    {
+      "name": "Коврик на торпедо",
+      "category": "Аксессуары",
+      "desc": "https://aliexpress.ru/item/1005002849008879.html"
+    },
+    {
+      "name": "Накладки на пороги",
+      "category": "Аксессуары",
+      "desc": "https://aliexpress.ru/item/1005004871322905.html"
+    },
+    {
+      "name": "Накладки на педали",
+      "category": "Аксессуары",
+      "desc": "https://aliexpress.ru/item/1005003727751486.html"
+    },
+    {
+      "name": "Чехлы на сидения",
+      "category": "Аксессуары",
+      "desc": "https://avtopilot1.ru/case/avtochehol-dlya-chevrolet-malibu-ix-restajling-2018/\r\n"
+    },
+    {
+      "name": "Газлифты капота",
+      "category": "Аксессуары",
+      "desc": "https://aliexpress.ru/item/1005002044369357.html"
+    },
+    {
+      "name": "Шнур для отключения Старт-Стоп",
+      "category": "Аксессуары",
+      "desc": "https://sl.aliexpress.ru/p?key=3BZ8ZFe"
+    },
+    {
+      "name": "микрик для \"Shift to park\"",
+      "category": "Электрика",
+      "desc": "Микропереключатель OMRON D2HWBL211H, концевой выключатель SNAP ACTION, с рычагом, SPDT, 0,1A/125ВAC\r\nclck.ru/39L8rN\r\n"
+    },
+    {
+      "name": "Щетка дворников ",
+      "category": "Аксессуары",
+      "desc": "Водительская 26` 65см\r\nПассажирская 18` 45см\r\nКрепление - крючок"
+    },
+    {
+      "name": "Коврик в багажник ЕВА",
+      "category": "Аксессуары",
+      "desc": "clck.ru/39L8x8\r\n"
+    },
+    {
+      "name": "Лампы заднего хода",
+      "class": "рест",
+      "category": "Свет/лампы",
+      "desc": "W16W\r\nclck.ru/39L93y\r\n\r\n"
+    },
+    {
+      "name": "Светодиодные лампы",
+      "category": "Свет/лампы",
+      "desc": "фары: оригинал HB3 и H11; китай/корея H7 и H1\r\n(ПЕРЕД ПОКУПКОЙ ПРОВЕРЬТЕ ЦОКОЛЬ НА СВОИХ ФАРАХ, ЭТО ВАЖНО)\r\nk7c\\k8c Dawn Knight (на озоне/вб)"
+    },
+    {
+      "name": "Сканер OBDll",
+      "category": "Аксессуары",
+      "desc": "https://ozon.ru/t/M9zgpDl",
+      "art": "."
+    },
+    {
+      "name": "АКБ",
+      "category": "АКБ",
+      "desc": "Размер 278х175х190\r\nНеобходимо покупать AGM. \r\nС завода работа генератора предполагает наличие AGM аккумулятора, поэтому обычный \"сдохнет\" за пару лет (т.к. у них различаются режимы заряда).\r\n\r\nЕсли денег нет, то можно поставить обычный акб. Но менять вы его будете чаще и  прыгать зимой у закрытой машины.",
+      "art": "48AGM"
+    },
+    {
+      "name": "Беспроводной carplay",
+      "category": "Аксессуары",
+      "desc": "Белый : https://ozon.ru/t/85z72Ze\r\n\r\nЧерный : https://ozon.ru/t/nNd1901",
+      "art": "-"
+    },
+    {
+      "name": "Прибор для привязки датчиков давления",
+      "category": "Резина/диски",
+      "desc": "https://ozon.ru/t/oRaZ32L",
+      "art": "EL50448"
+    },
+    {
+      "name": "Ремень доп.оборудования",
+      "class": "2.0",
+      "category": "Двигатель 2.0",
+      "desc": "5рк1750\r\n5к689\r\nDayco5050689\r\nContinental4050689",
+      "art": "AcDelco 12664598"
+    },
+    {
+      "name": "Цепь ГРМ",
+      "class": "Малибу 2.0",
+      "category": "Двигатель 2.0",
+      "desc": "Melling 31093SX",
+      "art": "Cloyes 90918SAX"
+    },
+    {
+      "name": "Свечи",
+      "class": "Малибу 2.0",
+      "category": "Двигатель 2.0",
+      "desc": "NGK 94489\r\nNGK94374\r\nBosch 96315\r\nNGK96315\r\nNGK 94372\r\nNGK 90495👍",
+      "art": "AcDelco 41125"
+    },
+    {
+      "name": "Распредвал",
+      "class": "Впускной",
+      "category": "Двигатель 2.0",
+      "desc": "-",
+      "art": "12626896"
+    },
+    {
+      "name": "Распредвал",
+      "class": "Выпускной",
+      "category": "Двигатель 2.0",
+      "desc": "-",
+      "art": "12626901"
+    },
+    {
+      "name": "Полезная ссылка",
+      "class": "Для всех",
+      "category": "Двигатель 2.0",
+      "desc": "Тут все есть. Бери и смотри",
+      "art": "https://www.rockauto.com/en/catalog/chevrolet,2017,malibu,2.0l+l4+turbocharged,3434332"
+    },
+    {
+      "name": "Предохранители 3pin",
+      "category": "Электрика",
+      "desc": "Alca 679200 (набор micro3)",
+      "art": "❌"
+    },
+    {
+      "name": "ДХО Дорест",
+      "category": "Свет/лампы",
+      "desc": "https://sl.aliexpress.ru/p?key=1I6oONR",
+      "art": "❌"
+    },
+    {
+      "name": "Тормозной диск задний",
+      "category": "Тормозная система",
+      "desc": "ATE 24.0112-0221.1\r\nComline ADC2971",
+      "art": "➖"
+    },
+    {
+      "name": "Сальник колена перед ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "587430 elring\r\n81-10458-00 reinz\r\n\r\n",
+      "art": "12661527"
+    },
+    {
+      "name": "Сальник колена зад ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "481450 elring\r\n811045700 reinz\r\n\r\n",
+      "art": "12653685"
+    },
+    {
+      "name": "Прокладка впуска ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "884.060 elring\r\n71-12158-00 reinz\r\n\r\n",
+      "art": "12637018"
+    },
+    {
+      "name": "Прокладка катализатора/турбины",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "766.900 elring",
+      "art": "12641115"
+    },
+    {
+      "name": "Прокладка выпуска блок/турбина ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "693.670 elring\r\n71-12187-00 reinz\r\n\r\n",
+      "art": "12673929"
+    },
+    {
+      "name": "Прокладки помпы ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "592.890 elring",
+      "art": "12641872"
+    },
+    {
+      "name": "Прокладка теплообменника ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "592.860 elring",
+      "art": "12641870"
+    },
+    {
+      "name": "Сальник/прокладка вакуумного насоса ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "587.890 elring\r\n81-10459-00 reinz\r\n\r\n",
+      "art": "12668429"
+    },
+    {
+      "name": "Прокладка ТНВД ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "789.970 elring",
+      "art": "12645181"
+    },
+    {
+      "name": "Прокладка байпаса ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "-",
+      "art": "12635750"
+    },
+    {
+      "name": "Прокладка на тройник охл. системы ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "599.130 elring",
+      "art": "12664202"
+    },
+    {
+      "name": "Прокладка датчиков распредвала ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "-",
+      "art": "12650970"
+    },
+    {
+      "name": "Прокладка вакуумного насоса",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "731.042 elring",
+      "art": "12665421"
+    },
+    {
+      "name": "Oil/Coolant Pipe Gasket",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "649.860 elring",
+      "art": "12662184"
+    },
+    {
+      "name": "Уплотнительное кольцо маслопровода турбины",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "649.820 elring",
+      "art": "12662186"
+    },
+    {
+      "name": "Прокладка трубки слива масла с турбины 2",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "642.800 elring",
+      "art": "12640468"
+    },
+    {
+      "name": "На турбину ",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "876.820 elring",
+      "art": "23238284"
+    },
+    {
+      "name": "Пыльник шруса (внешний)",
+      "class": ".",
+      "category": "Подвеска",
+      "desc": "Patron PDC0353\r\nNakayama G33141\r\nSpidan 26217\r\nSeinsa Autofren D8159\r\nMetalcaucho 01342\r\nFEBI 3288 или 3287\r\nBSG 65-705-016\r\nERT 500025",
+      "art": "."
+    },
+    {
+      "name": "Тяга рулевая",
+      "class": ".",
+      "category": "Подвеска",
+      "desc": "CTR CR0108\r\nCTR CRG19\r\n4U OPE03392\r\nDorman TI92090PR\r\nPatron PS2663",
+      "art": "23449526"
+    },
+    {
+      "name": "Боковые зеркала",
+      "class": "🇺🇸",
+      "category": "Экстерьер (бампера, зеркала, и т.п.)",
+      "desc": "Есть китайские зеркала, для поиска ввести на Алиэкспресс \"malibu mirror\"",
+      "art": "23372288, 84288099, GM1321538"
+    },
+    {
+      "name": "Катушки (модули) зажигания",
+      "class": "2.0",
+      "category": "Двигатель 2.0",
+      "desc": "Bremi 207/52\r\nCadic KD7623\r\nKrauf GCK0599TN\r\nLongho 8731731\r\nNTY ECZPL038\r\nPatron PCI1398\r\nStartVOLT SC0504\r\nStellox 6100240SX\r\nUTM CZ1243A",
+      "art": "12654078"
+    },
+    {
+      "name": "Поршень тормозного суппорта (перед)",
+      "class": ".",
+      "category": "Тормозная система",
+      "desc": "LYNXauto BC4362 \r\nПоршень тормозного суппорта переднего (Ø 60 mm)",
+      "art": "-"
+    },
+    {
+      "name": "Ремкомплект тормозного суппорта",
+      "class": ".",
+      "category": "Тормозная система",
+      "desc": "Lynx BC0469",
+      "art": "-"
+    },
+    {
+      "name": "Магнитная пробка поддона",
+      "class": "1.5",
+      "category": "Прокладки/Сальники 1.5",
+      "desc": "https://ozon.ru/t/eAK3b8y",
+      "art": "-"
+    },
+    {
+      "name": "Пробка поддона",
+      "class": "1.3",
+      "category": "Двигатель 1.3",
+      "desc": "55501526",
+      "art": "55498782"
+    },
+    {
+      "name": "Масляный фильтр",
+      "class": "1.3",
+      "category": "Двигатель 1.3",
+      "desc": "ACDelco PF66\r\nACDelco UPF66R\r\nFebi 181442\r\nFram PH12447\r\nMahle OC12688\r\nValvoline VO202\r\nMetaco 1020296\r\nK&N HP1021\r\n\r\nАналоги PF66:\r\n55501357\r\n55495105\r\n19458922",
+      "art": "55495105"
+    },
+    {
+      "name": "Воздушный фильтр",
+      "class": "1.3",
+      "category": "Двигатель 1.3",
+      "desc": "ACDelco A3251C\r\nMetaco 1000781\r\nEcogard XA11899\r\nWIX WA11180\r\nK&N 335107\r\nMANN C22036",
+      "art": "42712666"
+    },
+    {
+      "name": "Свечи зажигания",
+      "class": "1.3",
+      "category": "Двигатель 1.3",
+      "desc": "ACDelco 41106IP",
+      "art": "12688094"
+    },
+    {
+      "name": "Форсунка омывателя",
+      "class": "-",
+      "category": "Экстерьер (бампера, зеркала, и т.п.)",
+      "desc": "❌",
+      "art": "23181646"
+    }
+  ]
+}
